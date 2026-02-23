@@ -9,7 +9,9 @@ import path from "node:path";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss(), keycloakify({
-    accountThemeImplementation: "none"
+    accountThemeImplementation: "none",
+    themeName: "bookcourt-theme",
+    themeVersion: "20260223"
   })],
   resolve: {
     alias: {
