@@ -5,11 +5,7 @@ import { getKcContextMock } from "./login/mocks/getKcContextMock";
 
 const kcContext = getKcContextMock({
     pageId: "login.ftl",
-    overrides: {
-        locale: {
-            currentLanguageTag: "zh-TW"
-        }
-    }
+    overrides: {}
 });
 
 createRoot(document.getElementById("root")!).render(

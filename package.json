@@ -41,6 +41,8 @@
     "tsafe": "^1.8.5"
   },
   "devDependencies": {
+    "keycloakify-emails": "^3.3.1",
+    "jsx-email": "^1.8.6",
     "@eslint/js": "^9.39.1",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",
